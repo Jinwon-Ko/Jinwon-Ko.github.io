@@ -38,26 +38,28 @@ nav a { font-size: .875rem; color: var(--muted); }
 .icon-control { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 50%; padding: 7px; }
 .menu-toggle { display: none; }
 
-.profile { display: grid; grid-template-columns: 1.1fr .9fr; gap: 54px; align-items: center; padding: 62px 0 64px; }
+.profile { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 365px); gap: 48px; align-items: center; padding: 40px 0 42px; }
 .profile-copy { min-width: 0; container-type: inline-size; }
 .eyebrow { font: 400 .8125rem/1.5 var(--mono); letter-spacing: .07em; text-transform: uppercase; color: var(--accent); }
-h1 { font: 400 clamp(4rem, 7vw, 5.6rem)/1.02 var(--serif); letter-spacing: -.06em; margin: 22px 0 18px; }
+.profile .eyebrow { font-family: var(--sans); font-size: .875rem; line-height: 1.5; letter-spacing: 0; text-transform: none; }
+.department { display: block; color: var(--muted); }
+h1 { font: 400 clamp(4rem, 6.5vw, 5rem)/1.02 var(--serif); letter-spacing: -.06em; margin: 16px 0 12px; }
 .name-period { color: var(--accent); }
 .role { font-size: .875rem; color: var(--muted); }
 .native-name { display: inline-block; margin-right: 12px; color: var(--ink); }
-.research-statement { white-space: nowrap; font-size: clamp(1rem, 5.8cqi, 1.875rem); font-weight: 550; line-height: 1.27; letter-spacing: -.035em; margin: 28px 0 16px; }
+.research-statement { white-space: nowrap; font-size: clamp(1rem, 5.8cqi, 1.875rem); font-weight: 550; line-height: 1.27; letter-spacing: -.035em; margin: 22px 0 12px; }
 .research-statement em { color: var(--accent); font-style: normal; }
-.intro { max-width: 520px; color: var(--muted); font-size: 1rem; line-height: 1.75; }
-.affiliation { font-size: .875rem; line-height: 1.75; color: var(--muted); margin-top: 16px; }
+.intro { max-width: 560px; color: var(--muted); font-size: 1rem; line-height: 1.75; }
+.affiliation { font-size: .875rem; line-height: 1.75; color: var(--muted); margin-top: 14px; }
 .affiliation a { color: var(--ink); }
 .affiliation a:hover { color: var(--accent); }
-.profile-photo { width: 100%; max-width: 430px; height: auto; justify-self: end; }
-.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+.profile-photo { width: 100%; max-width: 365px; height: auto; justify-self: end; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
 .button { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 10px 18px; border: 1px solid var(--line); font-size: .875rem; font-weight: 600; }
 .button:hover { border-color: var(--accent); }
 .button.primary { background: var(--accent); border-color: var(--accent); color: var(--button-ink); }
 .button.primary:hover { filter: brightness(1.08); }
-.social-links { display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: .875rem; margin-top: 15px; color: var(--muted); }
+.social-links { display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: .875rem; margin-top: 12px; color: var(--muted); }
 .social-links a:hover, .paper-links a:hover, .contact-links a:hover { text-decoration: underline; text-underline-offset: 4px; }
 
 .section { padding: 45px 0 52px; border-top: 1px solid var(--line); }
@@ -124,7 +126,7 @@ footer a { color: var(--accent); }
   .nav-controls { margin-left: auto; gap: 8px; } .menu-toggle { display: grid; }
   nav { display: none; position: absolute; top: 64px; left: 0; right: 0; background: var(--bg); border-bottom: 1px solid var(--line); padding: 17px 32px; gap: 12px 24px; flex-wrap: wrap; }
   nav[data-open=true] { display: flex; }
-  .profile { grid-template-columns: 1.15fr .85fr; gap: 28px; padding: 42px 0 48px; }
+  .profile { grid-template-columns: 1.15fr .85fr; gap: 28px; padding: 32px 0 36px; }
   h1 { font-size: 4rem; } .role span { display: block; }
   .publication { grid-template-columns: 130px minmax(0,1fr); }
   .experience-grid { gap: 28px; }
@@ -138,9 +140,9 @@ footer a { color: var(--accent); }
   .container { padding-inline: 22px; }
   .nav-bar { gap: 10px; } .nav-controls { gap: 5px; }
   nav { padding-inline: 22px; }
-  .profile { container-type: inline-size; grid-template-columns: minmax(0, 1fr) 96px; gap: 18px; padding: 32px 0 38px; }
+  .profile { container-type: inline-size; grid-template-columns: minmax(0, 1fr) 96px; gap: 14px; padding: 24px 0 28px; }
   .profile-copy { display: contents; container-type: normal; }
-  .profile .eyebrow { grid-column: 1/-1; grid-row: 1; font-size: .75rem; letter-spacing: .03em; }
+  .profile .eyebrow { grid-column: 1/-1; grid-row: 1; font-size: .875rem; letter-spacing: 0; }
   .profile h1 { grid-column: 1; grid-row: 2; font-size: clamp(2.4rem, 12vw, 3.2rem); margin: 0; align-self: end; white-space: nowrap; }
   .profile .role { grid-column: 1; grid-row: 3; font-size: .8125rem; line-height: 1.6; }
   .profile .native-name { margin: 0 0 5px; }
