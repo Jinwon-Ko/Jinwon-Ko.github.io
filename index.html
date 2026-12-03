@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jinwon Ko is a computer vision and image processing researcher at Korea University. Research in color grading, image enhancement, and visual composition.">
+  <meta name="theme-color" content="#fafbfc">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Jinwon Ko | Computer Vision & Image Processing">
+  <meta property="og:description" content="Research in color, image enhancement, and visual structure at Korea University.">
+  <title>Jinwon Ko | Computer Vision & Image Processing</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main" data-ko="본문으로 이동">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="wordmark" href="#top" aria-label="Jinwon Ko home"><span class="monogram" aria-hidden="true">JK.</span><span>Jinwon Ko</span></a>
+      <nav aria-label="Main navigation" id="main-nav">
+        <a href="#research" data-ko="연구">Research</a>
+        <a href="#publications" data-ko="논문">Publications</a>
+        <a href="#experience" data-ko="경력">Experience</a>
+        <a href="#about" data-ko="소개">About</a>
+        <a href="#contact" data-ko="연락처">Contact</a>
+      </nav>
+      <div class="nav-controls">
+        <button id="language-toggle" class="text-control" type="button" aria-label="Switch to Korean">한국어</button>
+        <button id="theme-toggle" class="icon-control" type="button" aria-label="Switch to dark theme" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20.7 14.1A8.7 8.7 0 0 1 9.9 3.3 8.8 8.8 0 1 0 20.7 14.1Z"/></svg></button>
+        <button id="menu-toggle" class="icon-control menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Computer vision &amp; image processing</p>
+        <h1 id="hero-title">Jinwon Ko<span lang="ko">고진원</span></h1>
+        <p class="role" data-ko="고려대학교 전기전자공학과 · 석박사통합과정">Integrated M.S.–Ph.D. student · Korea University</p>
+        <h2 data-ko="영상의 색과 구조를 이해하고, 더 나은 시각 경험을 만듭니다.">Understanding visual structure.<br><em>Enhancing how we see.</em></h2>
+        <p class="hero-description" data-ko="참조 영상 기반 색감 보정, 효율적인 영상 개선, 의미선 기반 구도 분석을 연구합니다. 문제 정의부터 모델 설계, 구현과 평가까지 연결하는 연구를 지향합니다.">I research reference-based color grading, efficient image enhancement, and semantic scene structure—from problem formulation to models, implementation, and evaluation.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#research" data-ko="대표 연구 보기">Explore my research</a>
+          <a class="button" href="assets/Jinwon_Ko_CV.pdf" target="_blank" rel="noopener" data-ko="CV 보기 · PDF">View CV · PDF</a>
+        </div>
+        <div class="social-links" aria-label="Research profiles">
+          <a href="https://scholar.google.co.kr/citations?user=WgfZm_IAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+          <a href="https://github.com/Jinwon-Ko" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/jinwon-ko-b10a8a324/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="mailto:jwko@mcl.korea.ac.kr">Email</a>
+        </div>
+      </div>
+      <figure class="portrait">
+        <div class="portrait-frame"><img src="assets/jinwon-ko-profile.png" width="1121" height="1403" alt="Jinwon Ko" fetchpriority="high"></div>
+        <figcaption><span>Media Communications Lab</span><span>Seoul, Korea</span></figcaption>
+      </figure>
+    </section>
+
+    <div class="research-topics" aria-label="Research interests">
+      <span data-ko="참조 기반 색감 보정">Reference-based color grading</span>
+      <span data-ko="효율적인 영상 개선">Efficient image enhancement</span>
+      <span data-ko="의미 기반 장면 구조">Semantic scene structure</span>
+    </div>
+
+    <section id="research" class="section" aria-labelledby="research-title">
+      <div class="section-heading"><div><p class="eyebrow" data-ko="색, 문맥, 구도">Color, context &amp; composition</p><h2 id="research-title" data-ko="대표 연구">Selected research</h2></div><p class="section-aside" data-ko="문제에서 시작해, 시각적 결과로 이어지는 연구.">From a research question<br>to a visual result.</p></div>
+      <div class="research-grid">
+        <article class="research-card">
+          <a href="assets/canoncgt.png" class="research-image" data-lightbox data-caption="CanonCGT — color grading results from the paper. Reference images appear in the insets." aria-label="Enlarge CanonCGT results"><img src="assets/canoncgt.png" alt="CanonCGT results: a castle and a bird with multiple reference-based color grades" width="1628" height="542" loading="lazy"><span class="image-hint" data-ko="크게 보기">View figure</span></a>
+          <div class="research-body"><p class="venue">CVPR 2026 <span data-ko="제1저자">First author</span></p><h3>CanonCGT</h3><h4 data-ko="참조 영상 기반 색감 보정">Reference-based color grading</h4><p data-ko="입력 영상의 기존 색조를 중립적인 기준으로 변환한 뒤 참조 색감을 적용합니다. 영상의 구조와 색상 조화를 유지하면서 참조 영상의 분위기를 전달합니다.">A canonical pivot separates the input's existing tone from reference-driven grading, preserving scene structure and color harmony.</p><div class="paper-links"><a href="https://arxiv.org/abs/2606.01638" target="_blank" rel="noopener">Paper</a><a href="https://github.com/Jinwon-Ko/CanonCGT" target="_blank" rel="noopener">Code</a><a href="https://www.youtube.com/watch?v=NeXm4dkH_-k" target="_blank" rel="noopener">Video</a></div></div>
+        </article>
+        <article class="research-card">
+          <a href="assets/lutformer.png" class="research-image" data-lightbox data-caption="LUTFormer — the proposed framework in Figure 1(c)." aria-label="Enlarge LUTFormer framework"><img src="assets/lutformer.png" alt="LUTFormer uses multi-level image features and a transformer decoder to predict a context-aware 3D lookup table" width="840" height="366" loading="lazy"><span class="image-hint" data-ko="크게 보기">View figure</span></a>
+          <div class="research-body"><p class="venue">Neurocomputing 2026 <span data-ko="제1저자">First author</span></p><h3>LUTFormer</h3><h4 data-ko="영상 문맥을 반영하는 LUT">Context-aware image enhancement</h4><p data-ko="3D LUT 격자점을 query token으로 표현하고, 여러 수준의 영상 특징과 cross-attention으로 연결합니다. 영상 문맥을 반영하는 효율적인 색 변환을 예측합니다.">LUT grid points become structured query tokens, refined through cross-attention with multi-level image context for efficient enhancement.</p><div class="paper-links"><a href="https://doi.org/10.1016/j.neucom.2025.131863" target="_blank" rel="noopener">Paper</a><a href="https://github.com/Jinwon-Ko/LUTFormer" target="_blank" rel="noopener">Code</a></div></div>
+        </article>
+        <article class="research-card">
+          <a href="assets/slcd.png" class="research-image" data-lightbox data-caption="SLCD — comparison of semantic line selection approaches in Figure 1." aria-label="Enlarge semantic line detection figure"><img src="assets/slcd.png" alt="Semantic line detection on a landscape, comparing individual and pairwise selection with whole-combination reasoning" width="780" height="502" loading="lazy"><span class="image-hint" data-ko="크게 보기">View figure</span></a>
+          <div class="research-body"><p class="venue">CVPR 2024 <span data-ko="제1저자">First author</span></p><h3>SLCD</h3><h4 data-ko="의미선 조합으로 이해하는 장면">Semantic line combination detection</h4><p data-ko="개별 선이나 선 쌍을 넘어, 선 조합 전체가 표현하는 장면의 구도를 평가합니다. 소실점·대칭축 검출과 구도 기반 영상 검색에 활용합니다.">Reasoning about entire line combinations captures global scene composition, with applications to vanishing points, symmetry, and image retrieval.</p><div class="paper-links"><a href="https://arxiv.org/abs/2404.18399" target="_blank" rel="noopener">Paper</a><a href="https://github.com/Jinwon-Ko/SLCD" target="_blank" rel="noopener">Code</a></div></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="publications" class="section" aria-labelledby="publications-title">
+      <div class="section-heading"><div><p class="eyebrow" data-ko="학술 성과">Academic work</p><h2 id="publications-title" data-ko="논문">Publications</h2></div><div class="filters" role="group" aria-label="Filter publications"><button type="button" data-filter="all" aria-pressed="true" data-ko="전체 5편">All 5</button><button type="button" data-filter="first" aria-pressed="false" data-ko="제1저자 4편">First author 4</button></div></div>
+      <p id="publication-status" class="sr-only" aria-live="polite"></p>
+      <div class="publication-list">
+        <article class="publication" data-author="first"><div class="publication-venue"><span>2026</span><strong>CVPR</strong></div><div><h3><a href="https://arxiv.org/abs/2606.01638" target="_blank" rel="noopener">CanonCGT: Reference-Based Color Grading via Canonical Pivot Representation</a></h3><p><strong>Jinwon Ko</strong>, Keunsoo Ko, Chang-Su Kim</p><div class="paper-links"><a href="https://arxiv.org/abs/2606.01638" target="_blank" rel="noopener">Paper</a><a href="https://github.com/Jinwon-Ko/CanonCGT" target="_blank" rel="noopener">Code</a><span data-ko="제1저자">First author</span></div></div></article>
+        <article class="publication" data-author="first"><div class="publication-venue"><span>2026</span><strong>Neurocomputing</strong></div><div><h3><a href="https://doi.org/10.1016/j.neucom.2025.131863" target="_blank" rel="noopener">LUTFormer: Lookup Table Transformer for Image Enhancement</a></h3><p><strong>Jinwon Ko</strong>, Keunsoo Ko, Hanul Kim, Chang-Su Kim</p><div class="paper-links"><a href="https://doi.org/10.1016/j.neucom.2025.131863" target="_blank" rel="noopener">Paper</a><a href="https://github.com/Jinwon-Ko/LUTFormer" target="_blank" rel="noopener">Code</a><span data-ko="제1저자 · Vol. 660, 131863">First author · Vol. 660, 131863</span></div></div></article>
+        <article class="publication" data-author="first"><div class="publication-venue"><span>2024</span><strong>CVPR</strong></div><div><h3><a href="https://arxiv.org/abs/2404.18399" target="_blank" rel="noopener">Semantic Line Combination Detector</a></h3><p><strong>Jinwon Ko</strong>, Dongkwon Jin, Chang-Su Kim</p><div class="paper-links"><a href="https://arxiv.org/abs/2404.18399" target="_blank" rel="noopener">Paper</a><a href="https://github.com/Jinwon-Ko/SLCD" target="_blank" rel="noopener">Code</a><span data-ko="제1저자">First author</span></div></div></article>
+        <article class="publication" data-author="coauthor"><div class="publication-venue"><span>2024</span><strong>JVCIR</strong></div><div><h3><a href="https://www.sciencedirect.com/science/article/pii/S1047320324002098" target="_blank" rel="noopener">Image Cropping Based on Order Learning</a></h3><p>Nyeong-Ho Shin, Seon-Ho Lee, <strong>Jinwon Ko</strong>, Chang-Su Kim</p><p class="authorship" data-ko="제3저자">Third author</p><div class="paper-links"><a href="https://www.sciencedirect.com/science/article/pii/S1047320324002098" target="_blank" rel="noopener">Paper</a></div></div></article>
+        <article class="publication" data-author="first"><div class="publication-venue"><span>2022</span><strong>APSIPA ASC</strong></div><div><h3><a href="https://ieeexplore.ieee.org/document/9979887" target="_blank" rel="noopener">Unified Angle Adjustment Network for Image Composition Enhancement</a></h3><p><strong>Jinwon Ko</strong>, Nyeong-Ho Shin, Seonho Lee, Chang-Su Kim</p><p class="authorship" data-ko="제1저자">First author</p><div class="paper-links"><a href="https://ieeexplore.ieee.org/document/9979887" target="_blank" rel="noopener">Paper</a></div></div></article>
+      </div>
+    </section>
+
+    <section id="experience" class="section" aria-labelledby="experience-title">
+      <div class="section-heading"><div><p class="eyebrow" data-ko="연구와 구현을 연결하다">Research into practice</p><h2 id="experience-title" data-ko="연구 프로젝트">Research experience</h2></div><p class="section-aside" data-ko="산학·정부과제 및 대외 연구 프로그램">Collaborative projects<br>&amp; research programs</p></div>
+      <div class="experience-list">
+        <article class="experience"><div class="experience-meta"><time>2023.08 – 2024.08</time><span data-ko="산학과제">Industry collaboration</span></div><div><h3>Samsung Electronics</h3><h4 data-ko="Camera ISP 및 영상 품질 개선">Camera ISP &amp; image enhancement</h4><p data-ko="RAW-to-RGB 파이프라인의 지역적·전역적 명암비 개선과 색 보정 알고리즘 개발에 참여했습니다. C++ 구현과 비교 영상 기반의 화질 평가를 수행했습니다.">Developed local and global contrast enhancement and color correction methods for the RAW-to-RGB pipeline. Implemented algorithms in C++ and evaluated image quality through comparative experiments.</p><div class="tags"><span>C++</span><span>Camera ISP</span><span>Tone mapping</span></div></div></article>
+        <article class="experience"><div class="experience-meta"><time>2023.05 – 2023.11</time><span data-ko="대외 연구 프로그램">Research fellowship</span></div><div><h3>SKT AI Fellowship <span class="subtle" data-ko="5기">5th cohort</span></h3><h4 data-ko="RGB·IMU 기반 깊이 및 카메라 자세 추정">Visual-inertial depth &amp; camera pose estimation</h4><p data-ko="RGB 영상과 IMU 신호를 활용하는 깊이·카메라 자세 추정 모델 개발에 참여했습니다. 이미지 인코더와 팀원의 IMU 인코더를 통합하는 네트워크, 학습 파이프라인 및 결과 시각화를 담당했습니다.">Worked on depth and camera pose estimation using RGB images and IMU signals. Integrated image and IMU encoders, built the training pipeline, and visualized prediction results.</p><div class="tags"><span>PyTorch</span><span>Sensor fusion</span><span>Docker</span></div></div></article>
+        <article class="experience"><div class="experience-meta"><time>2021.09 – 2022.09</time><span data-ko="산학과제">Industry collaboration</span></div><div><h3>NAVER</h3><h4 data-ko="주요 객체와 의미선을 활용한 영상 구도 분석">Image composition analysis &amp; enhancement</h4><p data-ko="의미선 검출과 영상 각도 보정을 연구했습니다. 객체·의미선 주석 작업을 위한 PyQt 도구를 제작하고, 학습 및 성능 평가를 수행했습니다.">Researched semantic line detection and image angle adjustment. Built PyQt annotation tools for object and semantic line datasets, and conducted model training and evaluation.</p><div class="tags"><span>PyTorch</span><span>PyQt</span><span>Image composition</span></div></div></article>
+        <article class="experience"><div class="experience-meta"><time>2021.03 – 2022.02</time><span data-ko="정부과제">Government-funded research</span></div><div><h3 data-ko="국방과학연구소 (ADD)">Agency for Defense Development</h3><h4 data-ko="제한된 학습 데이터 환경의 이상 탐지">Anomaly detection with limited training data</h4><p data-ko="정상 데이터 중심의 학습 환경에서 이상을 구분하는 표현 학습과 이상 탐지 기법을 연구했습니다. 알고리즘 구현, 평가 및 연구 결과 문서화를 수행했습니다.">Studied representation learning and anomaly detection using normal training data for surveillance and reconnaissance. Implemented and evaluated methods, and documented the findings.</p><div class="tags"><span>PyTorch</span><span>Anomaly detection</span><span>Representation learning</span></div></div></article>
+      </div>
+    </section>
+
+    <section id="about" class="section" aria-labelledby="about-title">
+      <div class="about-grid"><div><p class="eyebrow" data-ko="소개">A little about me</p><h2 id="about-title" data-ko="소개 & 학력">About &amp; education</h2><p class="about-lead" data-ko="영상의 색과 구조를 이해하는 모델을 연구합니다.">I build models that understand the color and structure of images.</p><p data-ko="고려대학교 전기전자공학과 석박사통합과정에서 김창수 교수님의 지도를 받아 연구하고 있습니다. 관심 분야는 영상 개선, 참조 기반 색감 보정, Camera ISP, 그리고 의미선 기반 장면 구조 분석입니다.">I am an integrated M.S.–Ph.D. student in Electrical Engineering at Korea University, advised by Prof. Chang-Su Kim. My interests span image enhancement, reference-based color grading, camera ISP, and semantic scene structure.</p><p data-ko="데이터와 특징을 분석해 문제를 정의하고, 모델을 설계한 뒤 화질·실행 시간·메모리 사용량을 함께 검증하는 접근을 중요하게 생각합니다.">My research starts with analyzing data and features, then connects problem formulation and model design to careful evaluation of quality, runtime, and memory.</p><a class="inline-link" href="https://mcl.korea.ac.kr/" target="_blank" rel="noopener">Media Communications Lab</a></div><div class="education"><article><p class="date" data-ko="2021.03 – 2027.02 졸업예정">2021.03 – 2027.02 (expected)</p><h3 data-ko="석박사통합과정">Integrated M.S.–Ph.D.</h3><p data-ko="고려대학교 전기전자공학과">Electrical Engineering, Korea University</p><p class="advisor"><span data-ko="지도교수: ">Advisor: </span><a href="https://mcl.korea.ac.kr/people/professor/" target="_blank" rel="noopener">Prof. Chang-Su Kim</a></p></article><article><p class="date">2015.03 – 2021.02</p><h3 data-ko="공학사">B.S. in Electrical Engineering</h3><p data-ko="고려대학교">Korea University</p></article><div class="toolbox"><p class="eyebrow" data-ko="주요 사용 기술">Tools I work with</p><p>Python / PyTorch / C++ / Linux / Docker / PyQt</p></div></div></div>
+    </section>
+
+    <section id="patents" class="section" aria-labelledby="patents-title">
+      <div class="section-heading"><div><p class="eyebrow" data-ko="공동발명">Co-invented work</p><h2 id="patents-title" data-ko="특허">Patents</h2></div><p class="section-aside" data-ko="등록 2건 · 공개출원 1건">2 granted · 1 published application</p></div>
+      <div class="patents-list">
+        <article class="patent"><div><span class="patent-status" data-ko="등록">Granted</span><span class="patent-number">KR 10-2469219</span></div><h3 data-ko="이상 데이터 검출 방법 및 이를 위한 전자 장치">Method for Detecting Anomalous Data and Electronic Device Therefor</h3><p data-ko="출원번호 10-2022-0065470 · 공동발명자">Application 10-2022-0065470 · Co-inventor</p></article>
+        <article class="patent"><div><span class="patent-status" data-ko="등록">Granted</span><span class="patent-number">KR 10-2859644</span></div><h3 data-ko="주요 객체 정보를 활용한 영상 구도 분석 및 개선 방법, 컴퓨터 장치 및 컴퓨터 프로그램">Method, Computer Device, and Computer Program for Image Composition Analysis and Enhancement Using Major Object Information</h3><p data-ko="출원번호 10-2022-0140455 · 공동발명자">Application 10-2022-0140455 · Co-inventor</p></article>
+        <article class="patent"><div><span class="patent-status pending" data-ko="공개출원">Published application</span><span class="patent-number">KR 10-2026-0064403</span></div><h3 data-ko="영상의 명암비를 보정하기 위한 전자 장치, 방법 및 저장 매체">Electronic Device, Method, and Storage Medium for Correcting Contrast of an Image</h3><p data-ko="출원번호 10-2024-0164505 · 공동발명자">Application 10-2024-0164505 · Co-inventor</p></article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section" aria-labelledby="contact-title"><div><p class="eyebrow" data-ko="연구 · 협업 · 기회">Research · Collaboration · Opportunities</p><h2 id="contact-title" data-ko="함께 이야기해요.">Let's connect.</h2><a class="contact-email" href="mailto:jwko@mcl.korea.ac.kr">jwko@mcl.korea.ac.kr</a></div><div class="contact-side"><p data-ko="컴퓨터 비전과 영상처리에 관한 연구 교류와 협업을 환영합니다.">I welcome conversations about computer vision, image processing, and research collaborations.</p><a class="button" href="assets/Jinwon_Ko_CV.pdf" download data-ko="CV 다운로드">Download CV</a></div></section>
+    <footer><span>© 2026 Jinwon Ko</span><span data-ko="2026년 12월 업데이트">Updated December 2026</span><a href="#top" data-ko="맨 위로">Back to top</a></footer>
+  </main>
+  <dialog id="figure-dialog" aria-labelledby="figure-caption"><button id="close-figure" type="button" class="button" data-ko="닫기">Close</button><img id="figure-image" alt=""><p id="figure-caption"></p></dialog>
+</body>
+</html>
