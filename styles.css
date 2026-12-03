@@ -91,18 +91,16 @@ h1 { font: 400 clamp(4rem, 7vw, 5.6rem)/1.02 var(--serif); letter-spacing: -.06e
 .experience-meta { display: flex; align-items: baseline; flex-wrap: wrap; gap: 3px 12px; font-size: .875rem; color: var(--muted); margin-top: 5px; }
 .experience-meta span { color: var(--accent); }
 .experience > p { font-size: 1rem; color: var(--muted); margin-top: 10px; line-height: 1.7; }
-.background-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 54px; }
-.background-grid .section-heading { display: block; margin-bottom: 27px; }
-.background-grid .section-heading p { margin-top: 8px; }
-.education article + article { margin-top: 23px; }
+.education-section { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 36px; align-items: start; padding: 30px 0; }
+.education-section .section-heading { margin-bottom: 0; }
+.education { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
 .education .date { font-size: .875rem; color: var(--accent); margin-bottom: 5px; }
 .education h3 { font-size: 1.0625rem; font-weight: 600; }
 .education p:not(.date) { font-size: 1rem; color: var(--muted); }
-.education .advisor { margin-top: 4px; font-size: .875rem !important; }
-.education .advisor a { color: var(--accent); }
-.toolbox { margin-top: 25px; }
-.toolbox .eyebrow { font-size: .8125rem; letter-spacing: .04em; margin-bottom: 6px; }
-.patent + .patent { margin-top: 21px; }
+.toolbox { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 36px; margin-top: 30px; padding-top: 25px; border-top: 1px solid var(--line); }
+.toolbox h3 { font-size: 1.0625rem; font-weight: 600; }
+.toolbox > p { font-size: 1rem; color: var(--muted); word-break: keep-all; }
+.patents-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
 .patent > div { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: .8125rem; color: var(--muted); }
 .patent-status { color: var(--accent); }
 .patent h3 { font-size: 1rem; font-weight: 500; line-height: 1.5; margin-top: 7px; }
@@ -119,7 +117,6 @@ footer a { color: var(--accent); }
   .wordmark > span:last-child { display: none; }
   .profile { gap: 36px; }
   .research-journey { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 30px; }
-  .background-grid { gap: 36px; }
 }
 @media (max-width: 820px) {
   .nav-bar { min-height: 64px; position: relative; }
@@ -131,11 +128,10 @@ footer a { color: var(--accent); }
   h1 { font-size: 4rem; } .role span { display: block; }
   .publication { grid-template-columns: 130px minmax(0,1fr); }
   .experience-grid { gap: 28px; }
-  .background-grid { grid-template-columns: 1fr; gap: 0; }
-  .background-grid .section-heading { display: flex; }
-  .education { display: grid; grid-template-columns: 1fr 1fr; gap: 25px; }
-  .education article + article { margin: 0; }
-  .toolbox { grid-column: 1/-1; margin-top: 0; }
+  .education-section { grid-template-columns: 1fr; gap: 22px; }
+  .education { gap: 25px; }
+  .patents-list { grid-template-columns: 1fr; gap: 24px; }
+  .toolbox { grid-template-columns: 130px minmax(0, 1fr); gap: 24px; }
 }
 @media (max-width: 600px) {
   html { scroll-padding-top: 85px; }
@@ -167,7 +163,8 @@ footer a { color: var(--accent); }
   .publication-venue strong { margin: 0; }
   .publication h3 { font-size: 1.0625rem; }
   .experience-grid, .education { grid-template-columns: 1fr; gap: 25px; }
-  .background-grid .section-heading { display: block; }
+  .education-section { gap: 23px; }
+  .toolbox { grid-template-columns: 1fr; gap: 8px; }
   .contact-row { display: block; }
   .contact-email { font-size: clamp(1.4rem, 6.5vw, 1.8rem); }
   .contact-links { margin-top: 18px; }
